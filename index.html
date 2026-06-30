@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtor & Artista | ProdByFenixz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">FEN<span>I</span>X</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#tracks">Tracks & Beats</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h5>Artista & Produtor Musical</h5>
+            <h1>Transformando o que você quiser em <span>HITS!</span></h1>
+            <p>Disponível para produções, mixagem, masterização e composições exclusivas.</p>
+            <div class="hero-buttons">
+                <a href="#tracks" class="btn primary-btn">Ouvir Beats</a>
+                <a href="#contact" class="btn secondary-btn">Fazer Orçamento</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>O Artista por trás do Som</h2>
+                <p>João Victor Harbatink da Silva, mais conhecido como FENIX ou ProdByFenixz, é um jovem de 16 anos cantor e produtor musical apaixonado por criar sons que tocam o coração. Com uma carreira que abrange diversos estilos musicais, ele se destaca pela capacidade de transformar emoções em beats memoráveis. Uma voz única e batidas incriveis. VENHA CONHECER MEU TRABALHO!!!</p>
+                <div class="stats">
+                    <div class="stat-item"><h3>+50</h3><p>Beats Vendidos</p></div>
+                    <div class="stat-item"><h3>20K</h3><p>Streams</p></div>
+                    <div class="stat-item"><h3>100%</h3><p>Originalidade</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tracks" class="tracks-section">
+        <h2>Últimos Lançamentos & Beats</h2>
+        <div class="tracks-grid">
+            
+            <div class="track-card">
+                <div class="track-img">
+                    <i class="fa-solid fa-music class-icon"></i>
+                </div>
+                <div class="track-info">
+                    <h3>Type Beat - Veigh</h3>
+                    <p>Chill / Trap Beat - 110 BPM</p>
+                    <div class="audio-control-wrapper">
+                        <button class="play-btn" onclick="togglePlay('audio1', this)"><i class="fa-solid fa-play"></i></button>
+                        <audio id="audio1" src="balaclava.mp3"></audio>
+                    </div>
+                </div>
+            </div>
+
+            <div class="track-card">
+                <div class="track-img">
+                    <i class="fa-solid fa-compact-disc class-icon"></i>
+                </div>
+                <div class="track-info">
+                    <h3>Type Beat - Ryu The Runner</h3>
+                    <p>Trap Beat - 130 BPM</p>
+                    <div class="audio-control-wrapper">
+                        <button class="play-btn" onclick="togglePlay('audio2', this)"><i class="fa-solid fa-play"></i></button>
+                        <audio id="audio2" src="GOOFY.mp3"></audio>
+                    </div>
+                </div>
+            </div>
+
+            <div class="track-card">
+                <div class="track-img">
+                    <i class="fa-solid fa-guitar class-icon"></i>
+                </div>
+                <div class="track-info">
+                    <h3>Type Beat - 2zDinizz</h3>
+                    <p>Boombap / Rap - 90 BPM</p>
+                    <div class="audio-control-wrapper">
+                        <button class="play-btn" onclick="togglePlay('audio3', this)"><i class="fa-solid fa-play"></i></button>
+                        <audio id="audio3" src="B e a t   B o o m b a p   2.mp3"></audio>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-box">
+            <h2>Bora criar um hit?</h2>
+            <p>Entre em contato para licenciamento de beats ou produções personalizadas.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/yzxjoaoxx_/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@Fenixkk_oficial" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://open.spotify.com/intl-pt/artist/3BkwQ8lALeLwH1bu7ZIH7j?si=fbgwAFVfQ1Wfx4EoQ4nCxA" target="_blank"><i class="fa-brands fa-spotify"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-soundcloud"></i></a>
+            </div>
+            <p class="email-text">📧 contatofenixoficial1@meuemail.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FENIX/ProdByFenixz. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
